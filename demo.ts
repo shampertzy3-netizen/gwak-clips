@@ -1,0 +1,55 @@
+import type { ClipDTO } from "./types";
+
+export const DEMO_CLIPS: ClipDTO[] = [
+  {
+    id: "demo-clip-1",
+    rank: 1,
+    title: "The exact moment he made $50K on Whop",
+    hook: "He opens his dashboard live and shows the number nobody believes.",
+    transcript:
+      "Watch this. That is fifty thousand dollars in forty eight hours from one Whop page.",
+    startSec: 765,
+    endSec: 803,
+    viralityScore: 98,
+    viralityLabel: "High Retention",
+    tags: ["money", "high-energy"],
+    captionStyle: "hormozi",
+    aspectRatio: "9:16",
+    captionLines: ["WATCH THIS", "THAT'S $50,000", "IN 48 HOURS"],
+    retentionCurve: [100, 96, 92, 88, 90, 86, 82, 80, 78, 76, 74, 76, 72, 70, 68, 66, 64, 62, 60, 58, 56, 54, 52, 50, 48, 46, 44, 42],
+    estimatedViews: "41.7M",
+    hookTypes: ["Curiosity Gap", "Number Reveal"],
+    whopBounty: 250,
+    exportsCount: 1284,
+    downloadsCount: 941,
+  },
+  {
+    id: "demo-clip-2",
+    rank: 2,
+    title: "\"Nobody is coming to save you\" — full send mode",
+    hook: "The brutal 9-second pep talk that got 40M views as a clip.",
+    transcript: "Nobody is coming to save you. Not your mom, not the algorithm.",
+    startSec: 1420,
+    endSec: 1446,
+    viralityScore: 94,
+    viralityLabel: "Scroll Stopper",
+    tags: ["storytelling", "emotional"],
+    captionStyle: "karaoke",
+    aspectRatio: "9:16",
+    captionLines: ["NOBODY IS COMING", "TO SAVE YOU"],
+    retentionCurve: [100, 94, 89, 85, 82, 80, 78, 79, 74, 72, 70, 68, 67, 65, 63, 61, 60, 58, 56, 55, 53, 51, 50, 48, 47, 45, 44, 42],
+    estimatedViews: "18.9M",
+    hookTypes: ["Contrarian Statement"],
+    whopBounty: 150,
+    exportsCount: 862,
+    downloadsCount: 604,
+  },
+];
+
+export const DEMO_VIDEO = {
+  title: "How I Built A $30M Whop Empire From My Bedroom",
+  channel: "Iman Gadzhi",
+  durationSec: 4980,
+  viewsLabel: "4.1M views",
+  thumbnailUrl: null,
+};
